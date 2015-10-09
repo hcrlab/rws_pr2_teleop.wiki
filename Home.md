@@ -4,7 +4,7 @@ Justin Huang, Sarah Elliott, Sonya Alexandrova and Maya Cakmak , University of W
 ### Connect to the Web Server and Go to the Teleoperation Tab
 This app allows teleoperation of the robot. You can drive the robot, move its head and tuck the arms. It also works on mobile phones.
 
-![](https://raw.githubusercontent.com/wiki/hcrlab/say_something/images/say_something_screenshot.png)
+![](https://raw.githubusercontent.com/wiki/hcrlab/rws_pr2_teleop/images/teleop_screenshot.png)
 
 ### Before driving the robot
 It's recommended that you press the "tuck arms" button before driving the robot. This makes it less likely to hit things as you driving around. Also, be sure that all the cables are unplugged before driving the robot.
